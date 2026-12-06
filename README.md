@@ -1,19 +1,19 @@
 # Portfólio MX Digital
 
-Página de portfólio da MX Digital — 13 sites entregues para negócios de estética,
-terapias e psicologia no Rio Grande do Sul.
+Página de portfólio da MX Digital — 7 sites no ar: terapias, psicologia, consultoria e os
+produtos da própria MX (Gatlo AI e Fisga).
 
 Site estático, sem build. Basta servir a pasta.
 
 ```
 index.html              página inteira (HTML + CSS + JS inline)
 assets/mx-prateada.webp   logo da marca (header); icone-32/180.png = favicons
-assets/proj-*.webp      prints desktop dos 13 sites (usados acima de 720px)
-assets/mob-*.webp       prints mobile dos 13 sites (usados até 720px)
+assets/proj-*.webp      prints desktop dos sites (usados acima de 720px)
+assets/mob-*.webp       prints mobile dos sites (usados até 720px)
 ```
 
-A paleta e o fundo do hero são os mesmos do mxdigital.ia.br — roxo
-`#8B2FD4`/`#A855F7` e magenta `#d81b93`/`#ff3db0`. Se o site principal mudar de
+A paleta é a mesma do mxdigital.ia.br e da área de membros: fundo cinza
+`#1A1A1D` com pontilhado e azul `#1E50F0`/`#7FA6FF` (o roxo saiu em 12/2026). Se o site principal mudar de
 identidade, é aqui que precisa acompanhar.
 
 ## Rodar local
