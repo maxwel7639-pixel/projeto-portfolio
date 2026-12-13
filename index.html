@@ -4,25 +4,25 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<meta property="og:image" content="https://www.portfoliomx.online/assets/og-portfolio-azul.jpg" />
+<meta property="og:image" content="https://www.portfoliomx.online/assets/og-sistemas-ia.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Bandeira com o nome da MX Digital e a frase Portfólio de Sites" />
+<meta property="og:image:alt" content="Arte azul da MX Digital com a frase sites, sistemas e automações com IA" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="MX Digital" />
-<meta property="og:title" content="Portfólio de sites — MX Digital" />
-<meta property="og:description" content="7 sites no ar: terapias, psicologia, consultoria e os produtos da MX. Feitos pra vender." />
+<meta property="og:title" content="Sites, sistemas e automações com IA | MX Digital" />
+<meta property="og:description" content="Sites de clientes no ar e sistemas próprios da MX: CRM, prospecção, área de membros e automação de Instagram." />
 <meta property="og:url" content="https://www.portfoliomx.online/" />
 <meta property="og:locale" content="pt_BR" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Portfólio de sites — MX Digital" />
-<meta name="twitter:description" content="7 sites no ar: terapias, psicologia, consultoria e os produtos da MX. Feitos pra vender." />
-<meta name="twitter:image" content="https://www.portfoliomx.online/assets/og-portfolio-azul.jpg" />
-<meta name="twitter:image:alt" content="Bandeira com o nome da MX Digital e a frase Portfólio de Sites" />
+<meta name="twitter:title" content="Sites, sistemas e automações com IA | MX Digital" />
+<meta name="twitter:description" content="Sites de clientes no ar e sistemas próprios da MX: CRM, prospecção, área de membros e automação de Instagram." />
+<meta name="twitter:image" content="https://www.portfoliomx.online/assets/og-sistemas-ia.jpg" />
+<meta name="twitter:image:alt" content="Arte azul da MX Digital com a frase sites, sistemas e automações com IA" />
 
-<title>Portfólio de sites — MX Digital</title>
-<meta name="description" content="7 sites no ar: terapias, psicologia, consultoria e os produtos da MX. Portfólio da MX Digital, agência de Lajeado/RS." />
+<title>Sites, sistemas e automações com IA | MX Digital</title>
+<meta name="description" content="Sites, sistemas web e automações com IA para empresas. Portfólio da MX Digital, de Lajeado/RS." />
 <meta name="theme-color" content="#1A1A1D" />
 <meta name="robots" content="index,follow" />
 <link rel="canonical" href="https://www.portfoliomx.online/" />
@@ -39,21 +39,21 @@
       "@id": "https://mxdigital.ia.br/#mx",
       "name": "MX Digital",
       "url": "https://mxdigital.ia.br",
-      "image": "https://www.portfoliomx.online/assets/og-portfolio-azul.jpg",
+      "image": "https://www.portfoliomx.online/assets/og-sistemas-ia.jpg",
       "telephone": "+5551991580526",
       "areaServed": { "@type": "State", "name": "Rio Grande do Sul" },
       "address": { "@type": "PostalAddress", "addressLocality": "Lajeado", "addressRegion": "RS", "addressCountry": "BR" },
-      "description": "Criacao de sites para terapeutas, psicologos, consultorias e negocios locais."
+      "description": "Sites, sistemas web e automacoes com IA para empresas."
     },
     {
       "@type": "CollectionPage",
       "@id": "https://www.portfoliomx.online/#pagina",
       "url": "https://www.portfoliomx.online/",
-      "name": "Portfolio de sites da MX Digital",
+      "name": "Portfolio de sites, sistemas e automacoes da MX Digital",
       "inLanguage": "pt-BR",
       "isPartOf": { "@id": "https://mxdigital.ia.br/#mx" },
       "about": { "@id": "https://mxdigital.ia.br/#mx" },
-      "primaryImageOfPage": "https://www.portfoliomx.online/assets/og-portfolio-azul.jpg"
+      "primaryImageOfPage": "https://www.portfoliomx.online/assets/og-sistemas-ia.jpg"
     }
   ]
 }
@@ -267,6 +267,38 @@ header{position:fixed;top:0;left:0;right:0;z-index:50;padding:18px 0;background:
 .step-ico svg{width:22px;height:22px}
 .step h3{position:relative;margin-top:22px;font-size:21px;letter-spacing:-.01em}
 .step p{position:relative;margin-top:10px;color:var(--gray);font-size:15.5px;line-height:1.55;text-wrap:pretty}
+/* sistemas, casos e avaliacoes */
+.secao{padding:110px 0 30px}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,4.4vw,46px);margin-top:18px}
+.sec-head p{color:var(--gray);font-size:17px;margin-top:16px;text-wrap:pretty}
+.sis-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.sis{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden;transition:border-color .25s ease}
+.sis:hover{border-color:rgba(127,166,255,.4)}
+.sis-img{position:relative;aspect-ratio:1600/763;background:#111114;border-bottom:1px solid var(--line);overflow:hidden}
+.sis-img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.sis-nota{position:absolute;left:12px;bottom:12px;font-size:11.5px;font-weight:600;color:#fff;background:rgba(26,26,29,.82);border:1px solid var(--line);padding:5px 10px;border-radius:100px}
+.sis-body{padding:26px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.sis h3{font-size:22px;letter-spacing:-.01em}
+.sis-k{margin-top:6px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#2997FF}
+.sis p{color:var(--gray);font-size:15.5px;line-height:1.55;text-wrap:pretty}
+.sis-link{margin-top:auto;padding-top:12px;display:inline-flex;align-items:center;gap:8px;width:fit-content;color:#2997FF;font-weight:600;font-size:14.5px;text-decoration:none}
+.sis-link:hover{text-decoration:underline}
+.sis-link svg{width:14px;height:14px}
+.casos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.caso{padding:30px 28px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);display:flex;flex-direction:column;gap:8px}
+.caso h3{font-size:20px;margin-bottom:6px}
+.caso dt{margin-top:8px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#2997FF}
+.caso dd{margin:0;color:var(--gray);font-size:15.5px;line-height:1.55}
+.caso a{color:#2997FF}
+.avals{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.aval{margin:0;padding:32px 30px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);display:flex;flex-direction:column;gap:16px}
+.estrelas{display:flex;gap:4px;color:#2997FF}
+.estrelas svg{width:18px;height:18px}
+.aval blockquote{margin:0;font-size:17px;line-height:1.6;color:#fff;text-wrap:pretty}
+.aval figcaption{color:var(--gray);font-size:14.5px}
+.aval-fonte{margin-top:22px;font-size:14.5px;color:var(--gray)}
+.aval-fonte a{color:#2997FF}
 /* cta */
 .cta{padding:130px 0}
 .box{max-width:900px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:28px;padding:70px 44px;border:1px solid rgba(127,166,255,.25);border-radius:36px;background:radial-gradient(ellipse 80% 100% at 50% 0%,rgba(30,80,240,.16),transparent 70%),var(--bg-soft)}
@@ -296,6 +328,10 @@ footer{padding:44px 0 60px;border-top:1px solid var(--line);color:var(--gray-dim
 .box{padding:52px 24px;border-radius:28px}
 .brand-name{font-size:16px}
 .steps{grid-template-columns:1fr}
+.sis-grid,.casos,.avals{grid-template-columns:1fr}
+.secao{padding:80px 0 20px}
+.sis-body{padding:22px 20px 24px}
+.caso,.aval{padding:26px 22px}
 .step{padding:28px 24px 26px}
 .step-ico{top:26px;right:22px;width:42px;height:42px}
 .how{padding:80px 0}
@@ -368,20 +404,86 @@ footer{padding:44px 0 60px;border-top:1px solid var(--line);color:var(--gray-dim
 <main>
 <!-- ============ BANDEIRA ============
      O hero e um pano de verdade balancando ao vento, com o nome da MX e
-     "PORTFOLIO DE SITES" tecidos nele. O texto que estava aqui em HTML foi
+     "SITES, SISTEMAS E AUTOMACOES" tecidos nele. O texto que estava aqui em HTML foi
      PARA DENTRO do tecido: repetir "Nossos Projetos" por cima do pano seria
      dizer a mesma coisa duas vezes na mesma tela.
 
      A frase de posicionamento ficou, embaixo, porque ela nao cabe no pano sem
      virar letra miuda. -->
 <section class="hero-pano" aria-label="Portfólio da MX Digital">
-      <h1 class="so-leitor">Portfólio de sites da MX Digital</h1>
+      <h1 class="so-leitor">Sites, sistemas web e automações com IA para empresas</h1>
   <div class="pano-tela"><canvas id="pano"></canvas></div>
-  <p class="pano-sub reveal">Sites que convertem para terapeutas, psicólogos e consultorias — feitos para transformar visitantes em agendamentos.</p>
-  <a class="pano-rolar" href="#como-funciona" aria-label="Ver os projetos">
+  <p class="pano-sub reveal">Sites, sistemas web e automações com IA para empresas. Da página que traz o contato ao sistema que organiza o atendimento.</p>
+  <a class="pano-rolar" href="#sistemas" aria-label="Ver os projetos">
     <span>Ver os projetos</span>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
   </a>
+</section>
+
+<section class="secao" id="sistemas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="label reveal"><span class="dot"></span> Sistemas e automações com IA</span>
+      <h2 class="reveal">Sistemas que a MX <em class="hl">construiu</em></h2>
+      <p class="reveal">Além de sites, a MX desenvolve sistemas web e automações sob medida. Estes quatro estão no ar.</p>
+    </div>
+    <div class="sis-grid">
+      <article class="sis reveal">
+        <div class="sis-img"><img src="assets/proj-crm.webp" alt="Tela do CRM da MX com funil de leads, em dados fictícios" width="1600" height="763" loading="lazy" decoding="async" /><span class="sis-nota">Imagem com dados fictícios</span></div>
+        <div class="sis-body">
+          <h3>CRM MX Digital</h3>
+          <span class="sis-k">Problema que resolve</span>
+          <p>Leads, conversas e tarefas espalhados entre planilha e WhatsApp.</p>
+          <span class="sis-k">O que foi construído</span>
+          <p>Um CRM próprio com funil de leads, atendimento e automações num lugar só.</p>
+          <a class="sis-link" href="https://crm.mxdigital.ia.br" target="_blank" rel="noopener">Ver o CRM <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+      </article>
+      <article class="sis reveal">
+        <div class="sis-img"><img src="assets/proj-fisga.webp" alt="Tela inicial do Fisga, ferramenta de prospecção" width="1600" height="763" loading="lazy" decoding="async" /></div>
+        <div class="sis-body">
+          <h3>Fisga</h3>
+          <span class="sis-k">Problema que resolve</span>
+          <p>Achar negócios locais que ainda não têm site exige horas de busca manual.</p>
+          <span class="sis-k">O que foi construído</span>
+          <p>Uma ferramenta que busca negócios no Google Maps e mostra quem ainda não tem site.</p>
+          <a class="sis-link" href="https://fisga.pro" target="_blank" rel="noopener">Ver o Fisga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+      </article>
+      <article class="sis reveal">
+        <div class="sis-img"><img src="assets/proj-membros.webp" alt="Tela de entrada da área de membros Odyssey" width="1600" height="763" loading="lazy" decoding="async" /></div>
+        <div class="sis-body">
+          <h3>Área de Membros Odyssey</h3>
+          <span class="sis-k">Problema que resolve</span>
+          <p>Cursos e materiais soltos em links e grupos, sem acesso controlado.</p>
+          <span class="sis-k">O que foi construído</span>
+          <p>Uma área de membros com login, cursos e materiais organizados.</p>
+          <a class="sis-link" href="https://membros.mxdigital.ia.br/" target="_blank" rel="noopener">Ver a área de membros <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+      </article>
+      <article class="sis reveal">
+        <div class="sis-img"><img src="assets/proj-gatlo.webp" alt="Página do Gatlo-AI, automação de Instagram" width="1600" height="763" loading="lazy" decoding="async" /></div>
+        <div class="sis-body">
+          <h3>Gatlo-AI</h3>
+          <span class="sis-k">Problema que resolve</span>
+          <p>Responder um por um quem comenta pedindo o link no Instagram.</p>
+          <span class="sis-k">O que foi construído</span>
+          <p>Uma automação em que quem comenta uma palavra no post recebe o link por DM.</p>
+          <a class="sis-link" href="https://gatlo.mxdigital.ia.br/" target="_blank" rel="noopener">Ver o Gatlo-AI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="secao" id="sites" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:0">
+      <span class="label reveal"><span class="dot"></span> Sites</span>
+      <h2 class="reveal">Sites de clientes <em class="hl">no ar</em></h2>
+      <p class="reveal">Sites para terapeutas, psicólogos e consultorias, feitos para transformar visita em contato.</p>
+    </div>
+  </div>
 </section>
 
 <section class="stack-sec">
@@ -407,30 +509,87 @@ footer{padding:44px 0 60px;border-top:1px solid var(--line);color:var(--gray-dim
   </div>
 </section>
 
+<section class="secao" id="casos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="label reveal"><span class="dot"></span> Casos</span>
+      <h2 class="reveal">O problema, a entrega e o que <em class="hl">dá pra ver</em></h2>
+    </div>
+    <ul class="casos">
+      <li class="caso reveal">
+        <h3>Terapeuta holística</h3>
+        <dl>
+          <dt>Problema</dt><dd>Atendimento presencial e on-line sem um site próprio para apresentar o trabalho.</dd>
+          <dt>Entrega</dt><dd>Site com as terapias explicadas e agenda direta no WhatsApp.</dd>
+          <dt>Resultado observável</dt><dd>No ar em domínio próprio: <a href="https://www.isabelarezendeterapeuta.com.br" target="_blank" rel="noopener">isabelarezendeterapeuta.com.br</a></dd>
+        </dl>
+      </li>
+      <li class="caso reveal">
+        <h3>Consultoria criativa</h3>
+        <dl>
+          <dt>Problema</dt><dd>Um trabalho de storytelling que precisava de um site à altura do próprio método.</dd>
+          <dt>Entrega</dt><dd>Site que abre como uma investigação, no tom da marca.</dd>
+          <dt>Resultado observável</dt><dd>No ar em <a href="https://setiv.net" target="_blank" rel="noopener">setiv.net</a></dd>
+        </dl>
+      </li>
+      <li class="caso reveal">
+        <h3>Prospecção da própria MX</h3>
+        <dl>
+          <dt>Problema</dt><dd>Encontrar negócios sem site era uma busca manual no Google Maps.</dd>
+          <dt>Entrega</dt><dd>O Fisga, sistema que faz essa busca e separa quem ainda não tem site.</dd>
+          <dt>Resultado observável</dt><dd>No ar em <a href="https://fisga.pro" target="_blank" rel="noopener">fisga.pro</a></dd>
+        </dl>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="secao" id="avaliacoes" style="padding-bottom:110px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="label reveal"><span class="dot"></span> Avaliações no Google</span>
+      <h2 class="reveal">O que os clientes <em class="hl">escreveram</em></h2>
+    </div>
+    <div class="avals">
+      <figure class="aval reveal">
+        <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <blockquote>Fiquei muito satisfeita com o serviço prestado, além de ser pontual com o prazo.</blockquote>
+        <figcaption>Isabela Rezende Terapia Holística</figcaption>
+      </figure>
+      <figure class="aval reveal">
+        <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <blockquote>Eficiência. Eficácia. Sensibilidade e muito amor e dedicação aos trabalhos prestados. Um trabalho excelente a um custo/benefício melhor ainda. Obrigada MX Digital!!!</blockquote>
+        <figcaption>Andreia Boca</figcaption>
+      </figure>
+    </div>
+    <p class="aval-fonte reveal">Avaliações públicas no <a href="https://maps.google.com/?cid=10695267071852622845" target="_blank" rel="noopener">perfil da MX Digital no Google</a>.</p>
+  </div>
+</section>
+
 <section class="how" id="como-funciona">
   <div class="wrap">
     <div class="how-head">
       <h2 class="reveal">Como <em class="hl">funciona</em></h2>
-      <p class="reveal">Do primeiro "oi" no WhatsApp até o site no ar — sem reunião, sem briefing de dez páginas.</p>
+      <p class="reveal">Do primeiro "oi" no WhatsApp até a entrega no ar, sem reunião longa nem briefing de dez páginas.</p>
     </div>
     <ol class="steps">
       <li class="step reveal">
         <span class="step-num">01</span>
         <span class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
-        <h3>Você me conta o que faz</h3>
-        <p>Me manda uma mensagem no WhatsApp contando sobre seu negócio.</p>
+        <h3>Você me conta o que precisa</h3>
+        <p>Me manda uma mensagem no WhatsApp contando sobre seu negócio e o que hoje toma o seu tempo.</p>
       </li>
       <li class="step reveal">
         <span class="step-num">02</span>
         <span class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></span>
-        <h3>Eu crio o site</h3>
-        <p>Monto o design já pensando em transformar visita em agendamento.</p>
+        <h3>Eu desenho a solução</h3>
+        <p>Site, sistema ou automação, pensado para o seu processo e não um modelo pronto.</p>
       </li>
       <li class="step reveal">
         <span class="step-num">03</span>
         <span class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91 0z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
-        <h3>No ar em poucos dias</h3>
-        <p>Você recebe o link pronto, sem complicação.</p>
+        <h3>Você recebe no ar</h3>
+        <p>O link funcionando, sem complicação.</p>
       </li>
     </ol>
   </div>
@@ -439,16 +598,15 @@ footer{padding:44px 0 60px;border-top:1px solid var(--line);color:var(--gray-dim
 <section class="cta">
   <div class="wrap">
     <div class="box">
-      <span class="label reveal"><span class="dot"></span> Vagas limitadas por semana</span>
-      <h2 class="reveal">Quer um site assim pro <em class="hl">seu negócio?</em></h2>
-      <p class="reveal">Conta o que você faz no WhatsApp e eu te mostro em minutos como sua presença digital pode ficar.</p>
+      <h2 class="reveal">Quer um site, sistema ou automação pro <em class="hl">seu negócio?</em></h2>
+      <p class="reveal">Conta no WhatsApp o que você faz e o que quer resolver. A conversa começa por lá.</p>
       <a href="https://wa.me/5551991580526" target="_blank" rel="noopener" class="btn btn-primary btn-lg reveal">Falar no WhatsApp</a>
     </div>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap">MX Digital · Web design e marketing digital · Lajeado/RS</div></footer>
+<footer><div class="wrap">MX Digital · Sites, sistemas e automações com IA · Lajeado/RS</div></footer>
 
 <a class="wa" href="https://wa.me/5551991580526" target="_blank" rel="noopener" aria-label="Falar com a MX Digital no WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.13-.42-2.15-1.33-.8-.71-1.33-1.59-1.48-1.89-.15-.3-.02-.46.13-.61.15-.15.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.46 0 1.45 1.06 2.85 1.21 3.05.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12 21.5c-1.68 0-3.32-.45-4.75-1.3l-.34-.2-3.53.92.94-3.44-.22-.36A9.44 9.44 0 012.5 12C2.5 6.76 6.76 2.5 12 2.5S21.5 6.76 21.5 12 17.24 21.5 12 21.5zM12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.1 1.5 5.82L0 24l6.35-1.66A11.9 11.9 0 0012 24c6.63 0 12-5.37 12-12S18.63 0 12 0z"/></svg>
@@ -462,16 +620,14 @@ footer{padding:44px 0 60px;border-top:1px solid var(--line);color:var(--gray-dim
    Sem `src`, o card cai no mockup com as iniciais do cliente.
 ------------------------------------------------------------------ */
 const PROJECTS=[
- {id:'cristiana',name:'Cristiana Stringhi',cat:'terapias',badge:'Terapias',desc:'Psicoterapeuta holística e palestrante — presença digital que transmite acolhimento antes do primeiro contato.',url:'https://www.cristianastringhi.com.br',src:'assets/proj-cristiana.webp',srcMob:'assets/mob-cristiana.webp'},
- {id:'isabela',name:'Isabela Rezende',cat:'terapias',badge:'Terapias',desc:'Terapias holísticas e sistêmicas — atendimento presencial e on-line, com agenda direta no WhatsApp.',url:'https://www.isabelarezendeterapeuta.com.br',src:'assets/proj-isabela.webp',srcMob:'assets/mob-isabela.webp'},
- {id:'alexander',name:'Alexander Barnabés',cat:'psicologia',badge:'Psicologia',desc:'Psicólogo e psicanalista em Nova Iguaçu/RJ — terapia individual, de casal e familiar, presencial e on-line.',url:'https://www.alexander.inf.br',src:'assets/proj-alexander.webp',srcMob:'assets/mob-alexander.webp'},
- {id:'andrea',name:'Andrea Maurien',cat:'psicologia',badge:'Psicologia',desc:'Psicóloga da mulher, da adoção e da parentalidade em Florianópolis/SC — 35 anos de experiência na primeira dobra.',url:'https://www.psiandreamaurien.com.br',src:'assets/proj-andrea.webp',srcMob:'assets/mob-andrea.webp'},
- {id:'setiv',name:'SETIV Consultoria Criativa',cat:'consultoria',badge:'Consultoria',desc:'Storytelling criativo para palestras, shows e empresas — o site abre como uma investigação.',url:'https://setiv-git-previa-3-maxwel7639-pixels-projects.vercel.app',src:'assets/proj-setiv.webp',srcMob:'assets/mob-setiv.webp'},
- {id:'gatlo',name:'Gatlo AI',cat:'produto',badge:'Produto próprio',desc:'Produto da MX — quem comenta a palavra no post recebe o link na DM do Instagram, sozinho.',url:'https://gatlo.mxdigital.ia.br',src:'assets/proj-gatlo.webp',srcMob:'assets/mob-gatlo.webp'},
- {id:'fisga',name:'Fisga',cat:'produto',badge:'Produto próprio',desc:'Ferramenta de prospecção da própria MX — busca negócios no Google Maps e devolve quem ainda não tem site.',url:'https://www.fisga.pro',src:'assets/proj-fisga.webp',srcMob:'assets/mob-fisga.webp'}
+ {id:'cristiana',name:'Cristiana Stringhi',cat:'terapias',badge:'Terapias',desc:'Psicoterapeuta holística e palestrante. Presença digital que transmite acolhimento antes do primeiro contato.',url:'https://cristianastringhi.com.br',src:'assets/proj-cristiana.webp',srcMob:'assets/mob-cristiana.webp'},
+ {id:'isabela',name:'Isabela Rezende',cat:'terapias',badge:'Terapias',desc:'Terapias holísticas e sistêmicas: atendimento presencial e on-line, com agenda direta no WhatsApp.',url:'https://www.isabelarezendeterapeuta.com.br',src:'assets/proj-isabela.webp',srcMob:'assets/mob-isabela.webp'},
+ {id:'alexander',name:'Alexander Barnabés',cat:'psicologia',badge:'Psicologia',desc:'Psicólogo e psicanalista em Nova Iguaçu/RJ: terapia individual, de casal e familiar, presencial e on-line.',url:'https://www.alexander.inf.br',src:'assets/proj-alexander.webp',srcMob:'assets/mob-alexander.webp'},
+ {id:'andrea',name:'Andrea Maurien',cat:'psicologia',badge:'Psicologia',desc:'Psicóloga da mulher, da adoção e da parentalidade em Florianópolis/SC. 35 anos de experiência na primeira dobra.',url:'https://www.psiandreamaurien.com.br',src:'assets/proj-andrea.webp',srcMob:'assets/mob-andrea.webp'},
+ {id:'setiv',name:'SETIV Consultoria Criativa',cat:'consultoria',badge:'Consultoria',desc:'Storytelling criativo para palestras, shows e empresas. O site abre como uma investigação.',url:'https://setiv.net',src:'assets/proj-setiv.webp',srcMob:'assets/mob-setiv.webp'}
 ];
 
-const CATS=[{f:'all',label:'Todos'},{f:'terapias',label:'Terapias'},{f:'psicologia',label:'Psicologia'},{f:'consultoria',label:'Consultoria'},{f:'produto',label:'Produto próprio'}];
+const CATS=[{f:'all',label:'Todos'},{f:'terapias',label:'Terapias'},{f:'psicologia',label:'Psicologia'},{f:'consultoria',label:'Consultoria'}];
 const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const domain=u=>u.replace(/^https?:\/\//,'').replace(/\/+$/,'');
@@ -486,7 +642,7 @@ function preview(p,eager,num){
     <picture>${p.srcMob?`<source media="(max-width:720px)" srcset="${esc(p.srcMob)}" />`:''}
     <img class="ph-shot" src="${esc(p.src)}" alt="Print do site de ${esc(p.name)}" ${eager?'':'loading="lazy" '}decoding="async" /></picture>
   </div></div>`;
-  return `<div class="ph" role="img" aria-label="Prévia do site de ${esc(p.name)} — ${esc(domain(p.url))}">
+  return `<div class="ph" role="img" aria-label="Prévia do site de ${esc(p.name)}: ${esc(domain(p.url))}">
     ${bar}<div class="ph-body"><span class="ph-mono">${esc(initials(p.name))}</span></div>
   </div>`;
 }
@@ -802,12 +958,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
     x.fillStyle = '#143AA8';
     x.font = 'bold 118px Georgia, "Times New Roman", serif';
-    x.fillText('PORTF\u00d3LIO', W / 2, 400);
-    x.fillText('DE SITES', W / 2, 520);
+    x.fillText('SITES E', W / 2, 400);
+    x.fillText('SISTEMAS', W / 2, 520);
 
     x.fillStyle = '#3D7BFF';
     x.font = '600 30px "Helvetica Neue", Arial, sans-serif';
-    x.fillText('F E I T O S   P R A   V E N D E R', W / 2, 626);
+    x.fillText('A U T O M A \u00c7 \u00d5 E S   C O M   I A', W / 2, 626);
 
     // A trama: linhas finas nos dois sentidos, que e o que faz parecer tecido
     // e nao papel. Sem isso o pano dobra como plastico.
